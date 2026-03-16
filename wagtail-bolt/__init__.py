@@ -1,0 +1,2 @@
+class WagtailBoltException(Exception):
+    pass

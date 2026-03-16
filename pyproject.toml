@@ -1,0 +1,17 @@
+[project]
+name = "wagtail-bolt"
+version = "0.0.1"
+description = "Bolt API for Wagtail"
+requires-python = ">=3.12"
+
+dependencies = [
+    "django-bolt>=0.7.0",
+]
+
+[dependency-groups]
+dev = [
+    "icecream>=2.1.5",
+    "ruff>=0.15.6",
+    "wagtail>=7.0",
+    "wagtail-headless-preview>=0.8.0",
+]
